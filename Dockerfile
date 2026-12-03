@@ -1,6 +1,6 @@
 FROM python:3.12-slim
 
-WORKDIR/app
+WORKDIR /app
 
 ## Install dependencies first (cached layers)
 COPY requirements.txt .
